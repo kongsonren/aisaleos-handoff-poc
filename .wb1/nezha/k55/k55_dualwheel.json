@@ -81,13 +81,6 @@
     {
       "type": "REJECT_DUPLICATE_ORDER",
       "order_id": "KR-NEZHA-CLOUD-K55-HARDEN-20261020-DW1",
-      "at": "2026-12-16T02:33:52.644926+08:00",
-      "run": "49616361017",
-      "detail": "state=CLOSED executed_before=True"
-    },
-    {
-      "type": "REJECT_DUPLICATE_ORDER",
-      "order_id": "KR-NEZHA-CLOUD-K55-HARDEN-20261020-DW1",
       "at": "2026-12-16T16:47:12.649484+08:00",
       "run": "49756762068",
       "detail": "state=CLOSED executed_before=True"
@@ -287,6 +280,13 @@
       "at": "2026-12-22T15:58:46.056118+08:00",
       "run": "51005492700",
       "detail": "state=CLOSED executed_before=True"
+    },
+    {
+      "type": "REJECT_DUPLICATE_ORDER",
+      "order_id": "KR-NEZHA-CLOUD-K55-HARDEN-20261020-DW1",
+      "at": "2026-12-22T23:34:29.601426+08:00",
+      "run": "51097342179",
+      "detail": "state=CLOSED executed_before=True"
     }
   ],
   "rejection_counts": {
@@ -297,9 +297,9 @@
       "detail": "target=.wb1/nezha/k55/k55_test_target.dat"
     },
     "REJECT_DUPLICATE_ORDER:KR-NEZHA-CLOUD-K55-HARDEN-20261020-DW1": {
-      "count": 237,
-      "last_at": "2026-12-22T15:58:46.056097+08:00",
-      "last_run": "51005492700",
+      "count": 238,
+      "last_at": "2026-12-22T23:34:29.601404+08:00",
+      "last_run": "51097342179",
       "detail": "state=CLOSED executed_before=True"
     }
   },
