@@ -1,9 +1,9 @@
 {
-  "round_seq": 623,
-  "round_at": "2026-12-31T11:09:20.777760+08:00",
+  "round_seq": 624,
+  "round_at": "2026-12-31T18:40:27.571907+08:00",
   "actor": "CLOUD_NEZHA",
-  "runner": "ip-10-0-130-163",
-  "run_id": "52891600438",
+  "runner": "runnervmee2he",
+  "run_id": "52949763024",
   "run_attempt": "1",
   "decision": {
     "kind": "GENUINE_IDLE",
